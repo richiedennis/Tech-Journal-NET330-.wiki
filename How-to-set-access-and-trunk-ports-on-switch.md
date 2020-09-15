@@ -9,6 +9,7 @@
 * config
 * interface ____ (something like: interface fastethernet 1/0)
 * switchport mode trunk
+
 NOTE: If Error: "Command rejected: An interface whose trunk encapsulation is "Auto" can not be configured to "trunk" mode" pops up, first enter:
 * switchport trunk encapsulation dot1q
 
