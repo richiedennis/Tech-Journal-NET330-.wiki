@@ -1,2 +1,4 @@
 * Make sure you are using the right servers for DHCP and DNS. There are a few Server options but the correct one is under End Devices. If you use another one such as the Central-Office Server, it won't allow you to properly configure DHCP. 
 * Make sure you are connecting cables to the correct ports whether that be for trunks or for VLANs. This is essential.
+* When configuring DHCP it is important to remember to give the DHCP an IP, subnet, and gateway as well. This is necessary.
+* The DHCP's server pool isn't automatically on like the other ones so you will have to run the _no shutdown_ command. 
