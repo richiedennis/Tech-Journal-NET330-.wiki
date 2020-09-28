@@ -1,0 +1,2 @@
+* Make sure you are using the right servers for DHCP and DNS. There are a few Server options but the correct one is under End Devices. If you use another one such as the Central-Office Server, it won't allow you to properly configure DHCP. 
+* Make sure you are connecting cables to the correct ports whether that be for trunks or for VLANs. This is essential.
