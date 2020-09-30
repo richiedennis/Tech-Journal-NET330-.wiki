@@ -6,6 +6,8 @@ In order to configure a static NAT, you will need to run the following commands:
 * (config-if)#ip nat outside
 * (config-if)#exit
 * (config)#ip nat inside source static ____ ____
+
+
 Example: 
 * R1(config)#interface fastEthernet 0/0
 * R1(config-if)#ip nat inside
